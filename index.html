@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emperor Event Center — A Perfect Place Where Great Things Happen</title>
+<meta name="description" content="Emperor Event Center is an exclusive events venue in the heart of Valley Golf Country Club, Cainta, Rizal. One event a day. Weddings, debuts, birthdays, and corporate celebrations.">
+<meta property="og:title" content="Emperor Event Center">
+<meta property="og:description" content="An exclusive events venue in the heart of Valley Golf Country Club, Cainta, Rizal. One event a day.">
+<meta property="og:image" content="images/hero-garden-ceremony.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Figtree:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2a22;          /* deep evergreen — the golf-course dusk */
+  --porcelain:#fbfaf5;    /* ivory paper */
+  --gold:#b0893a;         /* antique gold */
+  --gold-soft:#d8c493;    /* champagne */
+  --stone:#6f7a71;        /* muted sage grey */
+  --line:rgba(176,137,58,.45);
+  --shadow:0 24px 60px -30px rgba(28,42,34,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Figtree',sans-serif;
+  font-weight:300;
+  background:var(--porcelain);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.serif{font-family:'Cormorant Garamond',serif}
+.logo{width:44px;height:44px;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.hero-logo{width:96px;height:96px;margin:0 auto 26px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.footer-logo{width:34px;height:34px}
+.display{font-family:'Marcellus',serif;font-weight:400}
+
+/* ---------- eyebrow labels ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:14px;
+  font-size:11px;letter-spacing:.35em;text-transform:uppercase;
+  color:var(--gold);font-weight:500;
+}
+.eyebrow::before,.eyebrow.center::after{content:"";width:36px;height:1px;background:var(--line)}
+
+/* ---------- nav ---------- */
+nav{
+  position:fixed;inset:0 0 auto 0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px clamp(20px,5vw,64px);
+  transition:background .4s,box-shadow .4s,padding .4s;
+  color:#fff;
+}
+nav.scrolled{background:rgba(251,250,245,.94);backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 rgba(28,42,34,.08);padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px}
+.crest{
+  width:40px;height:40px;border:1px solid currentColor;border-radius:50%;
+  display:grid;place-items:center;font-family:'Marcellus',serif;font-size:19px;
+  color:var(--gold-soft);
+}
+nav.scrolled .crest{color:var(--gold)}
+.brand-name{font-family:'Marcellus',serif;font-size:15px;letter-spacing:.22em;text-transform:uppercase}
+.nav-links{display:flex;gap:34px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:400}
+.nav-links a{opacity:.85;transition:opacity .2s}
+.nav-links a:hover{opacity:1;color:var(--gold)}
+nav .cta{
+  border:1px solid var(--gold-soft);padding:10px 22px;font-size:11px;
+  letter-spacing:.22em;text-transform:uppercase;transition:.3s;color:inherit;
+}
+nav .cta:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+@media(max-width:860px){.nav-links{display:none}}
+
+/* ---------- hero ---------- */
+header{
+  position:relative;min-height:100svh;display:grid;place-items:center;
+  overflow:hidden;color:#fff;text-align:center;
+}
+.hero-img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  animation:kenburns 22s ease-out both;
+}
+@keyframes kenburns{from{transform:scale(1.12)}to{transform:scale(1)}}
+header::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(20,30,24,.55) 0%,rgba(20,30,24,.25) 40%,rgba(20,30,24,.72) 100%);
+}
+.hero-frame{
+  position:absolute;inset:clamp(14px,3vw,34px);
+  border:1px solid rgba(216,196,147,.55);pointer-events:none;z-index:2;
+}
+.hero-frame::after{content:"";position:absolute;inset:6px;border:1px solid rgba(216,196,147,.25)}
+.hero-content{position:relative;z-index:3;padding:0 24px;max-width:900px}
+.hero-content .crest{width:64px;height:64px;font-size:30px;margin:0 auto 28px;border-color:rgba(216,196,147,.7)}
+.hero-kicker{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:22px}
+h1{
+  font-family:'Marcellus',serif;font-weight:400;
+  font-size:clamp(40px,7vw,84px);line-height:1.08;letter-spacing:.02em;
+}
+h1 em{font-family:'Great Vibes',cursive;font-style:normal;font-size:1.22em;letter-spacing:.01em;color:var(--gold-soft)}
+.hero-sub{
+  font-family:'Cormorant Garamond',serif;font-size:clamp(18px,2.2vw,23px);
+  font-style:italic;margin-top:24px;color:rgba(255,255,255,.88);
+}
+.hero-actions{margin-top:44px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:16px 38px;font-size:12px;letter-spacing:.25em;
+  text-transform:uppercase;font-weight:500;transition:.3s;
+}
+.btn-gold{background:var(--gold);color:#fff;border:1px solid var(--gold)}
+.btn-gold:hover{background:transparent;color:var(--gold-soft);border-color:var(--gold-soft)}
+.btn-ghost{border:1px solid rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.scroll-hint{
+  position:absolute;bottom:34px;left:50%;transform:translateX(-50%);z-index:3;
+  font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:rgba(255,255,255,.7);
+}
+.scroll-hint::after{
+  content:"";display:block;width:1px;height:42px;margin:10px auto 0;
+  background:linear-gradient(var(--gold-soft),transparent);
+  animation:drop 2.2s ease infinite;
+}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(80px,10vw,140px) clamp(20px,6vw,80px)}
+.narrow{max-width:1180px;margin:0 auto}
+h2{
+  font-family:'Marcellus',serif;font-weight:400;
+  font-size:clamp(30px,4vw,50px);line-height:1.15;margin:18px 0 22px;
+}
+h2 em{font-family:'Great Vibes',cursive;font-style:normal;font-size:1.18em;letter-spacing:.01em;color:var(--gold)}
+.lead{font-family:'Cormorant Garamond',serif;font-size:clamp(18px,2vw,22px);color:#3d4a41}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,90px);align-items:center}
+.about-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+  margin-top:46px;border-top:1px solid var(--line);padding-top:34px;
+}
+.stat .num{font-family:'Marcellus',serif;font-size:clamp(26px,3vw,38px);color:var(--gold)}
+.stat .lbl{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--stone);margin-top:6px}
+.about-photo{position:relative}
+.about-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--shadow)}
+.about-photo::after{
+  content:"";position:absolute;inset:18px -18px -18px 18px;
+  border:1px solid var(--line);z-index:-1;
+}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}.about-photo{order:-1}}
+
+/* spaces */
+.spaces{background:var(--ink);color:#f2f0e8}
+.spaces .eyebrow{color:var(--gold-soft)}
+.spaces h2 em{color:var(--gold-soft)}
+.spaces-head{text-align:center;max-width:680px;margin:0 auto 70px}
+.spaces-head .eyebrow{justify-content:center}
+.space-list{max-width:1180px;margin:0 auto;display:grid;gap:clamp(56px,7vw,96px)}
+.space{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,70px);align-items:center}
+.space:nth-child(even) .space-media{order:2}
+.space-media{position:relative;overflow:hidden}
+.space-media img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .8s ease}
+.space:hover .space-media img{transform:scale(1.05)}
+.space-media .tag{
+  position:absolute;top:16px;left:16px;background:rgba(28,42,34,.78);
+  border:1px solid rgba(216,196,147,.5);color:var(--gold-soft);
+  font-size:10px;letter-spacing:.3em;text-transform:uppercase;padding:8px 14px;
+}
+.space h3{font-family:'Marcellus',serif;font-weight:400;font-size:clamp(24px,2.8vw,34px);margin-bottom:14px}
+.space p{color:rgba(242,240,232,.78);max-width:52ch}
+.space .detail{
+  margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 26px;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);
+}
+.space .detail span{display:flex;align-items:center;gap:8px}
+.space .detail span::before{content:"·";color:var(--gold)}
+@media(max-width:860px){.space{grid-template-columns:1fr}.space:nth-child(even) .space-media{order:0}}
+
+/* moments */
+.moments-head{text-align:center;max-width:640px;margin:0 auto 60px}
+.moments-head .eyebrow{justify-content:center}
+.moment-grid{
+  max-width:1180px;margin:0 auto;display:grid;gap:22px;
+  grid-template-columns:repeat(3,1fr);
+}
+.moment{position:relative;overflow:hidden;background:var(--ink)}
+.moment img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .8s,opacity .8s}
+.moment:hover img{transform:scale(1.06);opacity:.85}
+.moment figcaption{
+  position:absolute;inset:auto 0 0 0;padding:44px 20px 18px;color:#fff;
+  background:linear-gradient(transparent,rgba(20,30,24,.85));
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;
+}
+.moment.wide{grid-column:span 2}
+.moment.wide img{aspect-ratio:16/10}
+@media(max-width:820px){.moment-grid{grid-template-columns:1fr 1fr}.moment.wide{grid-column:span 2}}
+@media(max-width:540px){.moment-grid{grid-template-columns:1fr}.moment.wide{grid-column:span 1}}
+
+/* promises */
+.promises{background:linear-gradient(180deg,#f4f1e6,#fbfaf5)}
+.promise-grid{
+  max-width:1180px;margin:60px auto 0;display:grid;gap:1px;background:var(--line);
+  grid-template-columns:repeat(3,1fr);border:1px solid var(--line);
+}
+.promise{background:var(--porcelain);padding:clamp(30px,3.4vw,48px)}
+.promise .glyph{font-family:'Cormorant Garamond',serif;font-size:40px;color:var(--gold);line-height:1;font-style:italic}
+.promise h3{font-family:'Marcellus',serif;font-weight:400;font-size:21px;margin:16px 0 10px}
+.promise p{font-size:15px;color:#4a564d}
+@media(max-width:820px){.promise-grid{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--ink);color:#f2f0e8;position:relative;overflow:hidden}
+.contact::before{
+  content:"E";position:absolute;right:-60px;bottom:-120px;
+  font-family:'Marcellus',serif;font-size:520px;color:rgba(216,196,147,.05);line-height:1;
+}
+.contact .eyebrow{color:var(--gold-soft)}
+.contact h2 em{color:var(--gold-soft)}
+.contact-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,90px);position:relative}
+.contact-list{margin-top:40px;display:grid;gap:26px}
+.c-item{border-left:1px solid var(--line);padding-left:22px}
+.c-item .lbl{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px}
+.c-item a{transition:color .2s}
+.c-item a:hover{color:var(--gold-soft)}
+.phones{display:grid;gap:4px;font-size:17px}
+.contact-card{
+  border:1px solid var(--line);padding:clamp(30px,4vw,52px);
+  background:rgba(251,250,245,.03);align-self:start;
+}
+.contact-card h3{font-family:'Marcellus',serif;font-weight:400;font-size:26px;margin-bottom:12px}
+.contact-card p{color:rgba(242,240,232,.75);font-size:15px;margin-bottom:26px}
+.contact-card .btn{display:block;text-align:center;margin-bottom:14px}
+.contact-card .note{font-size:12px;color:rgba(242,240,232,.5);text-align:center;font-style:italic;font-family:'Cormorant Garamond',serif;font-size:15px}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}}
+
+/* footer */
+footer{
+  background:#141f19;color:rgba(242,240,232,.6);
+  padding:34px clamp(20px,6vw,80px);display:flex;justify-content:space-between;
+  align-items:center;gap:16px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;
+}
+footer .brand-name{color:var(--gold-soft);font-size:12px}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .hero-img{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="brand" href="#top">
+    <img class="logo" src="images/logo.png" alt="Emperor Event Center logo">
+    <span class="brand-name">Emperor Event Center</span>
+  </a>
+  <div class="nav-links">
+    <a href="#about">The Venue</a>
+    <a href="#spaces">Spaces</a>
+    <a href="#moments">Moments</a>
+    <a href="#promises">The Emperor Promise</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a class="cta" href="#contact">Reserve a Date</a>
+</nav>
+
+<header id="top">
+  <img class="hero-img" src="images/hero-garden-ceremony.jpg" alt="Garden wedding ceremony beneath the white dome pavilion at Emperor Event Center">
+  <div class="hero-frame"></div>
+  <div class="hero-content">
+    <img class="logo hero-logo" src="images/logo.png" alt="Emperor Event Center — crowned Emperor logo">
+    <p class="hero-kicker">Valley Golf · Cainta, Rizal</p>
+    <h1>A perfect place where <em>great things</em> happen</h1>
+    <p class="hero-sub">One venue. One celebration a day. Yours, entirely.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="#contact">Reserve Your Date</a>
+      <a class="btn btn-ghost" href="#spaces">Explore the Spaces</a>
+    </div>
+  </div>
+  <div class="scroll-hint">Enter</div>
+</header>
+
+<section id="about">
+  <div class="narrow about-grid">
+    <div class="reveal">
+      <span class="eyebrow">The Venue</span>
+      <h2>In the heart of <em>Valley Golf</em> Country Club</h2>
+      <p class="lead">Emperor Event Center sits within the quiet greens of Valley Golf Country Club — minutes from the city, yet a world away from it.</p>
+      <p style="margin-top:18px;color:#4a564d">From garden ceremonies at golden hour to grand receptions beneath the Glass Hall, the venue hosts weddings, debuts, baptisms, birthdays, corporate seminars, and team retreats — always one celebration at a time, so the entire estate belongs to you and your guests.</p>
+      <div class="about-stats">
+        <div class="stat"><div class="num">1</div><div class="lbl">Event per day</div></div>
+        <div class="stat"><div class="num">4</div><div class="lbl">Distinct spaces</div></div>
+        <div class="stat"><div class="num">∞</div><div class="lbl">Moments made</div></div>
+      </div>
+    </div>
+    <div class="about-photo reveal">
+      <img src="images/garden-aisle-roses.jpg" alt="Garden aisle lined with roses and pampas at Emperor Event Center" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="spaces" id="spaces">
+  <div class="spaces-head reveal">
+    <span class="eyebrow center">The Spaces</span>
+    <h2>Four settings, <em>one story</em></h2>
+    <p style="color:rgba(242,240,232,.75)">Move through the estate as your celebration unfolds — vows in the garden, dinner in the hall, toasts on the roof deck, and a suite to end the night.</p>
+  </div>
+  <div class="space-list">
+
+    <article class="space reveal">
+      <div class="space-media">
+        <span class="tag">Reception</span>
+        <img src="images/imperial-glass-hall.jpg" alt="The Imperial Glass Hall dressed for a reception" loading="lazy">
+      </div>
+      <div>
+        <h3>The Imperial Glass Hall</h3>
+        <p>Light pours through glass walls onto crisp linens and candlelight. Our signature air-conditioned hall transforms for grand receptions, elegant dinners, and full-production programs.</p>
+        <div class="detail"><span>Air-conditioned</span><span>Banquet seating</span><span>Stage &amp; program-ready</span></div>
+      </div>
+    </article>
+
+    <article class="space reveal">
+      <div class="space-media">
+        <span class="tag">Ceremony</span>
+        <img src="images/empress-garden.jpg" alt="The Empress Garden ceremony aisle under open sky" loading="lazy">
+      </div>
+      <div>
+        <h3>The Empress Garden</h3>
+        <p>An open-air garden framed by the greens of Valley Golf — made for aisle walks at golden hour, garden cocktails, and prenup photoshoots that need no filter.</p>
+        <div class="detail"><span>Open-air ceremonies</span><span>Golden-hour light</span><span>Photoshoot-ready</span></div>
+      </div>
+    </article>
+
+    <article class="space reveal">
+      <div class="space-media">
+        <span class="tag">Cocktails</span>
+        <img src="images/roof-deck.jpg" alt="The Roof Deck set for an open-air ceremony overlooking the trees" loading="lazy">
+      </div>
+      <div>
+        <h3>The Roof Deck</h3>
+        <p>An open-air deck above the treetops, framed by greenery and fresh valley air. The Roof Deck hosts elevated ceremonies, cocktail hours, and intimate parties with a view.</p>
+        <div class="detail"><span>Treetop views</span><span>Open-air ceremonies</span><span>Cocktail receptions</span></div>
+      </div>
+    </article>
+
+    <article class="space reveal">
+      <div class="space-media">
+        <span class="tag">Retreat</span>
+        <img src="images/imperial-suite-pool.jpg" alt="The Imperial Suite and pool at dusk, with a poolside celebration underway" loading="lazy">
+      </div>
+      <div>
+        <h3>The Imperial Suite</h3>
+        <p>A private suite overlooking the pool — a calm space to prepare before the ceremony and rest after the last dance, with a poolside terrace made for family gatherings and after-parties.</p>
+        <div class="detail"><span>Bridal preparations</span><span>Poolside terrace</span><span>Overnight stay</span></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="moments">
+  <div class="moments-head reveal">
+    <span class="eyebrow center">Moments at Emperor</span>
+    <h2>Celebrated <em>here</em></h2>
+    <p style="color:#4a564d">Every week, another story begins at Emperor — say "I do" where hundreds of couples, families, and companies have marked their milestones.</p>
+  </div>
+  <div class="moment-grid">
+    <figure class="moment wide reveal">
+      <img src="images/moment-garden-celebration.jpg" alt="Newlyweds kissing as guests celebrate in the Empress Garden" loading="lazy">
+      <figcaption>Ceremonies in the Empress Garden</figcaption>
+    </figure>
+    <figure class="moment reveal">
+      <img src="images/moment-glass-hall-portrait.jpg" alt="Bride and groom portrait inside the Imperial Glass Hall" loading="lazy">
+      <figcaption>Portraits in the Glass Hall</figcaption>
+    </figure>
+    <figure class="moment reveal">
+      <img src="images/moment-evening-lights.jpg" alt="Couple dancing under string lights in the garden at night" loading="lazy">
+      <figcaption>Evenings under the lights</figcaption>
+    </figure>
+    <figure class="moment wide reveal">
+      <img src="images/moment-sparkler-sendoff.jpg" alt="Sparkler send-off with the newlyweds" loading="lazy">
+      <figcaption>Sparkler send-offs to remember</figcaption>
+    </figure>
+    <figure class="moment wide reveal">
+      <img src="images/moment-aisle-details.jpg" alt="Garden aisle with white orchids and Love is Patient signs" loading="lazy">
+      <figcaption>Every detail, considered</figcaption>
+    </figure>
+    <figure class="moment reveal">
+      <img src="images/moment-garden-pavilion.jpg" alt="White dome pavilion wrapped in roses" loading="lazy">
+      <figcaption>Vows at the garden pavilion</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="promises" id="promises">
+  <div class="moments-head reveal" style="margin-bottom:0">
+    <span class="eyebrow center">The Emperor Promise</span>
+    <h2>Why couples choose <em>Emperor</em></h2>
+  </div>
+  <div class="promise-grid">
+    <div class="promise reveal">
+      <div class="glyph">I.</div>
+      <h3>One event a day</h3>
+      <p>The entire estate is exclusively yours. No sharing the garden, the hall, or your moment with another celebration.</p>
+    </div>
+    <div class="promise reveal">
+      <div class="glyph">II.</div>
+      <h3>No corkage fees</h3>
+      <p>Bring your trusted caterer and suppliers, or let us connect you with our partners. Flexible, affordable, stress-free planning.</p>
+    </div>
+    <div class="promise reveal">
+      <div class="glyph">III.</div>
+      <h3>Free prenup photoshoot venue</h3>
+      <p>Book your wedding with us and capture your love story in our gardens and halls — the venue is yours for your prenup, on the house.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Begin Your Story</span>
+      <h2>Reserve <em>your date</em></h2>
+      <p style="color:rgba(242,240,232,.78);max-width:52ch">Dates at Emperor are held one celebration at a time — which means they go quickly. Message us for a viewing, a quotation, or to hold your date.</p>
+      <div class="contact-list">
+        <div class="c-item">
+          <div class="lbl">Call or Viber</div>
+          <div class="phones">
+            <a href="tel:+639173092061">+63 917 309 2061</a>
+            <a href="tel:+639171672025">+63 917 167 2025</a>
+            <a href="tel:+639109169835">+63 910 916 9835</a>
+            <a href="tel:+639178990504">+63 917 899 0504</a>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="lbl">Visit</div>
+          <p>74 Don Celso Tuazon Avenue, Brgy. San Juan,<br>Valley Golf, 1920 Cainta, Rizal, Philippines</p>
+          <a href="https://maps.google.com/?q=Emperor+Event+Center+Valley+Golf+Cainta" target="_blank" rel="noopener" style="color:var(--gold-soft);font-size:13px;letter-spacing:.15em;text-transform:uppercase">Get directions →</a>
+        </div>
+        <div class="c-item">
+          <div class="lbl">Follow</div>
+          <a href="https://www.facebook.com/official.emperoreventcenter" target="_blank" rel="noopener">facebook.com/official.emperoreventcenter</a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-card reveal">
+      <h3>Schedule a private viewing</h3>
+      <p>See the Glass Hall dressed, walk the Empress Garden, and picture your day exactly as it will be. Viewings are by appointment, arranged around our event calendar.</p>
+      <a class="btn btn-gold" href="https://www.facebook.com/official.emperoreventcenter" target="_blank" rel="noopener">Message Us on Facebook</a>
+      <a class="btn btn-ghost" href="tel:+639173092061">Call +63 917 309 2061</a>
+      <p class="note">"A perfect place where great things happen."</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span style="display:flex;align-items:center;gap:10px"><img class="logo footer-logo" src="images/logo.png" alt=""><span class="brand-name">Emperor Event Center</span></span>
+  <span>Valley Golf, Cainta, Rizal · One event a day</span>
+  <span>© 2026 Emperor Event Center. All rights reserved.</span>
+</footer>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>60)},{passive:true});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
